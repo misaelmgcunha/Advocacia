@@ -1,0 +1,79 @@
+@charset "UTF-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Oxanium:wght@200..800&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --cor1: #0F2A44;
+    --cor2: #C9A24D;
+    --cor3: #F4F4F4;
+    --cor4: #6B6B6B;
+    --cor5: #FFFFFF;
+
+    --fonte1: "Roboto", sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: var(--fonte1);
+    transition: 0.2s linear;
+}
+
+section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.2); /* Sombra única para todo o bloco */
+    background-color: var(--cor5);
+    overflow: hidden;
+}
+
+/* HEADER DA PÁGINA*/
+
+header {
+    background-color: var(--cor1);
+
+}
+
+header section {
+    margin: 0 auto;
+    max-width: 1480px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header section > img {
+    max-width: 80px;
+    margin-left: 15px;
+    margin-right: 10px;
+}
+
+header section nav > a {
+    font-size: 1.2em;
+    margin-right: 10px;
+    text-decoration: none;
+    font-weight: 300;
+    color: var(--cor5);
+}
+
+header section nav > a:hover {
+    color: var(--cor2);
+}
+
+/* BANNER PARALLAX DA PÁGINA */
+
+.banner {
+    background-image: url('../img/direito-civil.png');
+    background-position: left bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    height: 30vh;
+}

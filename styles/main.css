@@ -70,7 +70,7 @@ header section nav > a:hover {
 /* BANNER PARALLAX DA PÁGINA */
 
 .banner {
-    background-image: url('img/banner_inicio.png');
+    background-image: url('../img/banner_inicio.png');
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -121,14 +121,19 @@ header section nav > a:hover {
     box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
 
-.area-atuacao > .cards > .card > img {
+.area-atuacao > .cards > .card > .pages {
+    text-decoration: none;
+    color: var(--cor5);
+}
+
+.area-atuacao > .cards > .card > .pages > img {
     width: 100%;
     display: block;
     height: 250px;
 
 }
 
-.area-atuacao > .cards > .card > p {
+.area-atuacao > .cards > .card > .pages > p {
     color: var(--cor3);
 }
 
@@ -244,9 +249,6 @@ header section nav > a:hover {
     width: 100%;
     display: block;
     height: 150px;
-    
-    background-color: var(--cor3);
-    border-radius: 50%;
 }
 
 @media (max-width: 768px) {
