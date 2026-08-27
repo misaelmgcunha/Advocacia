@@ -235,6 +235,8 @@ header section nav > a:hover {
 
 .area-servicos > .cards > .card > p {
     color: var(--cor3);
+    font-size: 1.3em;
+    font-weight: bold;
 }
 
 @media (max-width: 768px) {
