@@ -4,125 +4,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="main.css">
     <link rel="shortcut icon" href="img/logo_advocacia.ico" type="image/x-icon">
     <title>Roberto & Associados - Advocacia</title>
 </head>
 
 <body>
     <header>
-        <!-- SEÇÃO 1 / MENU DE NAVEGAÇÃO -->
-        <section>
-            <img src="img/logo_advocacia.png" alt="Roberto & Associados">
+        <div id="hd-empresa">
+            <img src="img/logo_advocacia2.png" alt="Logo Roberto & Associados">
+            
+            <div id="hd-e-nome">
+                <p id="nome-emp">ROBERTO &<br>ASSOCIADOS</p>
+                <p id="ramo-emp">ADVOCACIA</p>
+            </div>
+        </div>
 
-            <nav>
-                <a href="#atuacao">Áreas de Atuação</a>
-                <a href="#sobre">Sobre</a>
-                <a href="#contato">Contato</a>
-            </nav>
-        </section>
-    </header>
+        <nav id="hd-menu">
+            <ul>
+                <li><a href="#se-inicio">Início</a></li>
+                <li><a href="#se-arat">Áreas de atuação</a></li>
+                <li><a href="#se-sono">Sobre nós</a></li>
+                <li><a href="#se-difer">Diferenciais</a></li>
+                <li><a href="#se-contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <div id="hd-wapp">
+            <a href="https://wa.me/5511999998888" target="_blank"><i class="fa-brands fa-whatsapp"></i> Fale conosco</a>
+        </div>
+
+        <button id="hd-burger" aria-label="Abrir menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header> <!-- FIM DO HEADER DA PÁGINA -->
+
     <main>
-        <!-- SEÇÃO 2 / EFEITO PARALLAX -->
-        <section class="banner"></section>
+        <!-- SEÇÃO 1 / HERO -->
+        <section class="hero" id="se-inicio">
+            <div class="hero-conteudo">
+                <h1>Soluções jurídicas com <span>excelência</span> e atendimento personalizado.</h1>
+                <div class="hero-linha"></div>
+                <p>Conte com um escritório experiente e dedicado para proteger seus direitos e buscar as melhores soluções em todas as etapas da sua jornada.</p>
+                
+                <div id="hr-botoes">
+                    <a href="https://wa.me/5511999998888" target="_blank" class="btn-dourado"><i class="fa-brands fa-whatsapp"></i> Fale conosco</a>
+                    <a href="#se-sono" class="btn-outline">Conheça nosso escritório <i class="fa-solid fa-arrow-right-long"></i></a>
+                </div>
+            </div>
+        </section> <!-- FIM DA SEÇÃO HERO -->
 
-        <!-- SEÇÃO 3 / ÁREAS DE ATUAÇÃO -->
-        <section class="area-atuacao" id="atuacao">
-            <h2>ÁREAS DE ATUAÇÃO</h2>
+        <!-- SEÇÃO 2 / ÁREAS DE ATUAÇÃO -->
+        <section class="area-atuacao" id="se-arat">
+            <div class="titulo-secao">
+                <span class="subtitulo-linha">ÁREAS DE ATUAÇÃO</span>
+                <h2>Especialistas em diversas áreas do Direito</h2>
+            </div>
             
             <div class="cards">
                 <div class="card">
-                    <a class="pages" href="pages/direito-civil.html" target="_self">
-                        <img src="img/direito-civil.png" alt="Direito Civil">
-                        <h3>Direito Civil</h3>
-                        <p>Contratos, indenizações e obrigações.</p>
-                    </a>
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    <h3>Direito Civil</h3>
+                    <p>Soluções jurídicas para questões do dia a dia, com segurança e clareza.</p>
                 </div>
 
                 <div class="card">
-                    <a class="pages" href="pages/direito-trabalhista.html" target="_self">
-                        <img src="img/direito-trabalhista.png" alt="Direito Trabalhista">
-                        <h3>Direito Trabalhista</h3>
-                        <p>Defesa de empregados e empregadores.</p>
-                    </a>
+                    <i class="fa-solid fa-user-tie"></i>
+                    <h3>Direito Trabalhista</h3>
+                    <p>Defesa dos seus direitos no ambiente de trabalho.</p>
                 </div>
 
                 <div class="card">
-                    <a class="pages" href="pages/direito-prev.html" target="_self">
-                        <img src="img/direito-previdenciario.png" alt="Direito Previdenciário">
-                        <h3>Direito Previdenciário</h3>
-                        <p>Aposentadorias e benefícios.</p>
-                    </a>
+                    <i class="fa-solid fa-building"></i>
+                    <h3>Direito Empresarial</h3>
+                    <p>Segurança jurídica para seu negócio crescer.</p>
                 </div>
 
                 <div class="card">
-                    <a class="pages" href="pages/direito-penal.html" target="_self">
-                        <img src="img/direito-penal.png" alt="Direito Penal">
-                        <h3>Direito Penal</h3>
-                        <p>Atuação técnica e responsável.</p>
-                    </a>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Direito Previdenciário</h3>
+                    <p>Planejamento e proteção para o seu futuro.</p>
                 </div>
             </div>
-        </section>
+        </section> <!-- FIM DA SEÇÃO ÁREAS DE ATUAÇÃO -->
 
-        <!-- SEÇÃO 4 / SOBRE O ESCRITÓRIO -->
-        <section class="sobre-escritorio" id="sobre">
-            <h2>SOBRE O ESCRITÓRIO</h2>
-
+        <!-- SEÇÃO 3 / SOBRE O ESCRITÓRIO -->
+        <section class="sobre-escritorio" id="se-sono">
             <div class="escritorio">
-                <img src="img/escritorio.png" alt="Escritório">
+                <img src="img/escritorio.png" alt="Escritório Roberto & Associados">
 
                 <div class="texto-escritorio">
-                    <p>O escritório Roberto & Associados atua com foco em soluções jurídicas sólidas, oferecendo atendimento personalizado e absoluto compromisso com a ética profissional.</p>
+                    <span class="subtitulo-linha">SOBRE O ESCRITÓRIO</span>
+                    <h2>Tradição, experiência<br>e um olhar moderno para o Direito</h2>
                     
-                    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Soluta possimus non ex quae, ratione sit quisquam quas illum ut ad quo sed labore optio nihil mollitia, aliquam rem autem architecto. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nostrum, id tempora! Numquam pariatur vitae temporibus, vel beatae quae, asperiores minus non debitis quos at possimus iste id assumenda a magni.</p>
+                    <p>O Roberto & Associados é um escritório de advocacia comprometido com a ética, a transparência e a busca constante por resultados.<br>Atuamos com dedicação para oferecer soluções jurídicas eficientes, sempre valorizando o relacionamento próximo com nossos clientes.</p>
+
+                    <a href="#se-contato" class="btn-outline-escuro">Fale Conosco <i class="fa-solid fa-arrow-right-long"></i></a>
                 </div>
             </div>
-        </section>
+        </section> <!-- FIM DA SEÇÃO SOBRE O ESCRITÓRIO -->
 
-        <!-- SEÇÃO 5 / DIFERENCIAIS -->
-        <section class="diferencial">
-            <h2>DIFERENCIAIS</h2>
+        <!-- SEÇÃO 4 / DIFERENCIAIS -->
+        <section class="diferencial" id="se-difer">
+            <div class="titulo-secao">
+                <span class="subtitulo-linha">NOSSOS DIFERENCIAIS</span>
+                <h2>Por que escolher o Roberto & Associados?</h2>
+            </div>
 
             <div class="itens">
                 <div class="item">
-                    <img src="img/atendimento-humanizado.png" alt="Atendimento">
-                    <h3>Atendimento humanizado</h3>
+                    <i class="fa-regular fa-handshake"></i>
+                    <h3>Atendimento Personalizado</h3>
+                    <p>Você sempre em primeiro lugar.</p>
                 </div>
-                <div class="item">
-                    <img src="img/transparencias-processos.png" alt="Transparencia">
-                    <h3>Transparência nos processos</h3>
+
+                <div class="item item-borda">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Compromisso com Resultados</h3>
+                    <p>Sua causa em boas mãos.</p>
                 </div>
+
                 <div class="item">
-                    <img src="img/atuacao-estrategica.png" alt="Estrategica">
-                    <h3>Atuação estratégica</h3>
-                </div>
-                <div class="item">
-                    <img src="img/experiencia-comprovada.png" alt="Experiencia">
-                    <h3>Experiência comprovada</h3>
+                    <i class="fa-solid fa-users"></i>
+                    <h3>Equipe Especializada</h3>
+                    <p>Advogados experientes em diversas áreas.</p>
                 </div>
             </div>
-        </section>
+        </section> <!-- FIM DA SEÇÃO DIFERENCIAIS -->
 
-        <!-- SEÇÃO 6 / CONTATO -->
-        <section class="contato" id="contato">
-            <h2>CONTATO</h2>
-            
-            <h3>PRECISA DE ORIENTAÇÃO JURÍDICA?</h3>
-            <p>Entre em contato e agende uma consulta.</p>
-            <p><a class="botao" href="#">Fale conosco</a></p>
+        <!-- SEÇÃO 5 / CTA CONTATO -->
+        <section class="contato-cta" id="se-contato">
+            <div class="cta-container">
+                <div class="cta-texto">
+                    <h2>Está em busca de um<br>escritório de <span>confiança?</span></h2>
+                    <p>Entre em contato agora mesmo e receba um atendimento personalizado para o seu caso.</p>
+                </div>
 
-            <p class="icones">
-                <img class="icones-contato" src="img/email-icon.png" alt="e-mail">
-                <img class="icones-contato" src="img/telefone-icon.png" alt="telefone">
-                <img class="icones-contato" src="img/whatsapp-icon.png" alt="whatsapp">
-                <img class="icones-contato" src="img/instagram-icon.png" alt="instagram">
-            </p>
-        </section>
+                <div class="cta-acao">
+                    <a href="https://wa.me/5511999998888" target="_blank" class="btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i> Fale conosco pelo WhatsApp <i class="fa-solid fa-arrow-right-long"></i>
+                    </a>
+                </div>
+            </div>
+        </section> <!-- FIM DA SEÇÃO CTA CONTATO -->
+
+        <!-- SEÇÃO 6 / MAPA (AV. PAULISTA) -->
+        <section class="mapa">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.1975870299253!2d-46.65867582466988!3d-23.56134617879982!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59c8da0aa315%3A0xd59f9431f2c9776a!2sAv.%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section> <!-- FIM DA SEÇÃO MAPA -->
     </main>
+
     <footer>
-        <p>Site fictício feito por <a href="https://instagram.com/misaelcunha.dev" target="_blank">Misael Cunha</a></p>
+        <div class="ft-superior">
+            <div class="ft-logo">
+                <img src="img/logo_advocacia2.png" alt="Logo Roberto & Associados">
+                <div>
+                    <p class="ft-nome">ROBERTO &<br>ASSOCIADOS</p>
+                    <p class="ft-ramo">ADVOCACIA</p>
+                </div>
+            </div>
+
+            <div class="ft-infos">
+                <p><i class="fa-solid fa-phone"></i> +55 11 9999-8888</p>
+                <p><i class="fa-solid fa-location-dot"></i> Av. Paulista, 123 - Bela Vista<br>São Paulo/SP</p>
+                <p><i class="fa-regular fa-envelope"></i> contato@robertoassociados.com.br</p>
+            </div>
+
+            <div class="ft-social">
+                <a href="https://instagram.com/misaelcunha.dev" target="_blank" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="ft-inferior">
+            <p>© 2026 <a href="https://instagram.com/misaelcunha.dev" target="_blank">Misael Cunha</a>. Todos os direitos reservados.</p>
+            <p>Landing Page desenvolvida para empresa fictícia.</p>
+        </div>
     </footer>
+
+    <script src="https://kit.fontawesome.com/e70338b9bd.js" crossorigin="anonymous"></script>
+    <script>
+        const burger = document.getElementById('hd-burger');
+        const menu = document.getElementById('hd-menu');
+        const icone = burger.querySelector('i');
+
+        burger.addEventListener('click', () => {
+            menu.classList.toggle('ativo');
+            icone.classList.toggle('fa-bars');
+            icone.classList.toggle('fa-xmark');
+        });
+
+        document.querySelectorAll('#hd-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.remove('ativo');
+                icone.classList.add('fa-bars');
+                icone.classList.remove('fa-xmark');
+            });
+        });
+    </script>
 </body>
 
 </html>
